@@ -8,3 +8,13 @@ Este arquivo define as regras de qualidade e testes do sistema, com foco na segu
 * Os testes serão executados em diferentes navegadores (Chrome, Firefox, Safari) e dispositivos (desktop, mobile).
 * Os testes serão automatizados para verificar a funcionalidade e a usabilidade do sistema.
 * Implementar testes a cada novo conjunto de funcionalidades ou alterações no sistema.
+
+# Formatação e código
+* Utilizar conformidade ESLint para garantir a formatação e o estilo de código consistente.
+* Utilizar TypeScript para garantir a tipagem estática e a detecção de erros no código.
+* utilizar "no any" para evitar o uso de tipos genéricos "any" no código.
+
+happy-path:
+    * Testar o fluxo normal de uso do sistema, verificando se as funcionalidades são executadas corretamente.
+error-path:
+    * Testar os cenários de erro do sistema, verificando se as mensagens de erro são exibidas corretamente.
