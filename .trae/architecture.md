@@ -43,3 +43,8 @@ O sistema será implementado em fases:
 * As variáveis de ambiente serão armazenadas no arquivo ".env" na raiz do projeto.
 * As variáveis de ambiente serão utilizadas para configurar o sistema, como as credenciais de acesso ao banco de dados, chaves de API, e URLs de serviços externos.
 * As variáveis de ambiente não devem ser commitadas no repositório Git.
+
+# Docker
+* O sistema será containerizado utilizando Docker.
+* Deverá criar o container para o front-end, utilizando Nginx.
+* As configurações do Docker Compose serão fornecidas no arquivo "docker-compose.yml".
