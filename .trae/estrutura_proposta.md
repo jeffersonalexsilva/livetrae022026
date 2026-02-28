@@ -63,7 +63,7 @@ Observações:
 - RBAC:
   - Role `customer`: acesso limitado pela `account` do usuário; políticas para impedir leitura/escrita fora da conta.
   - Role `admin`: manutenção.
-- URLs (conforme architecture): API Directus: `https://traetest.interagencia.com.br`; MCP: `https://traetest.interagencia.com.br/mcp`.
+- URLs (conforme architecture): API Directus: `https://dominiodasuaapi`; MCP: `https://dominiodasuaapi/mcp`.
 
 ### 4.1 Validação do Esquema (MCP)
 - `account` existe e contém `id` e `description` (CEP).
@@ -115,7 +115,7 @@ Observações:
 
 ### 7.1.2 Backend (BFF)
 1. `.env` do backend:
-   - `DIRECTUS_URL=https://traetest.interagencia.com.br`
+   - `DIRECTUS_URL=https://dominiodasuaapi`
    - `PORT=3000`
    - `CORS_ORIGIN=http://localhost:5173`
 2. Rotas:

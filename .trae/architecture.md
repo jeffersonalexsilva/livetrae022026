@@ -29,8 +29,8 @@ O sistema será implementado em fases:
 * Utilizar biblioteca cors para permitir o acesso à API de diferentes origens.
 * As regras de segurança e acesso serão implementadas no back-end, utilizando autorização baseada em roles (RBAC).
 * URLs:
-    * A API RESTful do Directus será acessada através da URL: https://testetrar.interagencia.com.br.
-    * A interface do Directus (MCP) será acessada através da URL: https://testetrae.interagencia.com.br/mcp.
+    * A API RESTful do Directus será acessada através da URL: https://dominiodasuaapi.
+    * A interface do Directus (MCP) será acessada através da URL: https://dominiodasuaapi/mcp.
 * Tratamento de erros:
     * O sistema deve tratar erros 401, 403 e 500, exibindo mensagens de erro amigáveis ao usuário.
     * Em caso de erro, o sistema deve logar as informações do erro no console para facilitar a depuração.
